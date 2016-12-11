@@ -1,3 +1,12 @@
+public class TicTacToe {
+	    private char[][] board; 
+	    private char currentPlayerMark;
+            public TicTacToe() {
+	        board = new char[3][3];
+	        currentPlayerMark = 'x';
+	        initializeBoard();
+	    }
+
 //Set/Rest the board back to all empty values.
 public void initializaBoard() {
 
@@ -7,3 +16,4 @@ public void initializaBoard() {
         //Loop through columns
         for (int j = O; j < 3; j++) {
             board[i] [j] = '-';
+
